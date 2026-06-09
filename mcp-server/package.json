@@ -1,0 +1,17 @@
+{
+  "name": "et-orderservice-context-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing OrderService project context to AI coding assistants",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
